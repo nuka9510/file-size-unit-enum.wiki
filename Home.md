@@ -81,6 +81,7 @@ fileSizeUnitEnum.SI;
 ## [Classes](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes)
 
 * **[FileSizeUnit](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#filesizeunit)**
+  * [Constructor](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#constructor)
   * [Instance properties](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-properties)
   * [Instance methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods)
   * [Static methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods)
