@@ -84,17 +84,17 @@ fileSizeUnitEnum.SI;
   * [Constructor](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#constructor)
   * [Instance properties](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-properties)
   * [Instance methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods)
-  * [Static methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods)
+  * [Static methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#static-methods)
 * **[IEC](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#iec)**
   * [Enum constants](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#enum-constants)
   * [Instance properties](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-properties-1)
   * [Instance methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods-1)
-  * [Static methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods-1)
+  * [Static methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#static-methods-1)
 * **[SI](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#si)**
   * [Enum constants](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#enum-constants-1)
   * [Instance properties](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-properties-2)
   * [Instance methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods-2)
-  * [Static methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#instance-methods-2)
+  * [Static methods](https://github.com/nuka9510/file-size-unit-enum/wiki/Classes#static-methods-2)
 
 ---
 
