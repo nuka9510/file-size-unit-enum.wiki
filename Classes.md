@@ -16,6 +16,7 @@
 
 | Property |  |  |  |
 | --- | --- | --- | --- |
+| value | `string` | `readonly` | * `FileSizeUnit`객체 고유 값 |
 | baseBytes | `number` \| `null` | `readonly` | * 기준 값 (단위 `bytes`) |
 | power | `number` | `readonly` | * 단위 별 승수 |
 | unitName | `string` | `readonly` | * 단위 명 |
@@ -67,6 +68,7 @@
 
 | Property |  |  |  |
 | --- | --- | --- | --- |
+| value | `string` | `readonly` | * `IEC`객체 고유 값 |
 | baseBytes | `number` \| `null` | `readonly` | * 기준 값 (단위 `bytes`) |
 | power | `number` | `readonly` | * 단위 별 승수 |
 | unitName | `string` | `readonly` | * 단위 명 |
@@ -120,6 +122,7 @@
 
 | Property |  |  |  |
 | --- | --- | --- | --- |
+| value | `string` | `readonly` | * `SI`객체 고유 값 |
 | baseBytes | `number` \| `null` | `readonly` | * 기준 값 (단위 `bytes`) |
 | power | `number` | `readonly` | * 단위 별 승수 |
 | unitName | `string` | `readonly` | * 단위 명 |
